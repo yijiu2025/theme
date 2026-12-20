@@ -368,6 +368,8 @@ Every contribution goes a long way.
 | [RetroWeb](https://github.com/yijiu2025/retroweb) | Retrosynthesis workbench frontend (same stack, SSO-embedded) |
 | [retro](https://github.com/yijiu2025/retro) | Retrosynthesis backend (Python + rdchiral / RDKit) |
 | [wb-logkit](https://github.com/yijiu2025/log) | Zero-dependency logging library |
+| [stable-deviceid](https://github.com/yijiu2025/deviceid) | Stable device ID & browser fingerprint library |
+| [challenge-client](https://github.com/yijiu2025/challenge-client) | Human-challenge (PoW) shared library for SPAs |
 
 ## License
 
